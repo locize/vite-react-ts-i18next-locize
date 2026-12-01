@@ -1,4 +1,4 @@
-interface Resources {
+export default interface Resources {
   "translation": {
     "clickLogos": "Click on the logos to learn more!",
     "counter_one": "Changed language just once",
@@ -6,5 +6,3 @@ interface Resources {
     "editCode": "Edit <1>src/App.tsx</1> and save to test HMR."
   }
 }
-
-export default Resources;
